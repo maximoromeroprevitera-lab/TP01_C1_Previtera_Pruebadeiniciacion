@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class Rotation : MonoBehaviour
 {
+    // Warning: 'rotationAmount' es public, cualquier clase lo puede mutar.
+    // Pasalo a [SerializeField] private float rotationAmount = 10f;
     public float rotationAmount = 10f;
 
     void Update()
